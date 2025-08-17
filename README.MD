@@ -8,7 +8,7 @@ This repository documents an end-to-end data pipeline and Business Intelligence 
 
 The following diagram visualizes the complete data flow from source to final reporting.
 
-![Architecture Diagram](End-to-End-Data-Pipeline-&-BI-Architecture.png)
+![Architecture Diagram](End-to-End%20Data%20Pipeline%20&%20BI%20Architecture.png)
 
 ## 🛠️ Technology Stack
 
@@ -81,7 +81,7 @@ Bu repository, gerçek dünya senaryosunu simüle eden, uçtan uca bir veri boru
 
 Aşağıdaki şema, verinin kaynaktan nihai rapora kadar olan tüm akışını görselleştirmektedir.
 
-![Architecture Diagram](End-to-End-Data-Pipeline-&-BI-Architecture.png)
+![Architecture Diagram](End-to-End%20Data%20Pipeline%20&%20BI%20Architecture.png)
 
 ## 🛠️ Teknoloji Yığını (Technology Stack)
 
